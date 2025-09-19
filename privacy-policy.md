@@ -34,6 +34,12 @@ This Privacy Policy is effective as of september 18 2025 and will remain in effe
 
 We reserve the right to update or change our Privacy Policy at any time and you should check this Privacy Policy periodically. If we make any material changes to this Privacy Policy, we will notify you either through the email address you have provided us, or by placing a prominent notice on our app.
 
+## Account and Data Deletion
+
+Users may request deletion of their account and all associated data at any time from within the app. When a deletion request is made, we will permanently remove your user profile, tasks, and schedules from our database. Some data may be retained for legal or regulatory reasons, such as billing or compliance records, as required by law. Once your account is deleted, this action cannot be undone and your data cannot be recovered.
+
+For further assistance or questions about data deletion, please contact our support team.
+
 
 ## Contact Information
 
